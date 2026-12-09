@@ -1,5 +1,7 @@
 # Kaiva Bridge · OpenAPI to MCP Server
 
+> Part of [Kaiva Bridge](https://github.com/ai-kaiva/bridge): one product, one CLI (`npx @kaiva/cli`). This repo holds only the OpenAPI and GraphQL docs; the product, its issues and everything else are at [ai-kaiva/bridge](https://github.com/ai-kaiva/bridge).
+
 Convert an OpenAPI 3, Swagger or GraphQL API into a managed MCP server that Claude, ChatGPT, Cursor, VS Code, Codex and any other AI client can use. A public spec works with no account.
 
 ## Create an MCP server from an API

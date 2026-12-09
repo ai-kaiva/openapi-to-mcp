@@ -8,11 +8,13 @@
     ".github"
   ],
   "rules": [
-    "To create a live MCP server from a public OpenAPI or Swagger spec with no account, run: npx @kaiva/cli bridge try --openapi <spec-url> (add --json for machine-readable output). --openapi also takes a link to the API's docs page (Redoc, Scalar or Swagger UI).",
+    "To create a live MCP server from a public OpenAPI or Swagger spec with no account, run: npx @kaiva/cli bridge try --openapi <spec-url> (--json for JSON output).",
+    "--openapi also takes a link to the API's docs page (Redoc, Scalar or Swagger UI): Bridge follows it to the spec.",
     "Without the CLI, send POST https://api.kaiv.ai/api/bridge/claimable with JSON {\"specUrl\": \"<spec-url>\"} or {\"spec\": \"<spec text>\"}. The answer has mcpUrl, apiKey (shown once, sent as Authorization: Bearer <apiKey>), claimUrl, expiresAt and tools.",
     "A server created without an account offers only the spec's GET operations, accepts no credentials, and lasts 72 hours or 500 tool calls. Never send credentials to it; they are refused.",
     "Always give the user the claimUrl. Claiming keeps the server in their Kaiva Bridge workspace at the same address, under their plan.",
-    "For a private API, or to choose which operations are tools, sign in first: npx @kaiva/cli login, then npx @kaiva/cli bridge push <name> --openapi <spec-url> --read-only (or --graphql <endpoint>). New tools start switched off; --read-only switches on the ones that read.",
+    "For a private API, sign in first (npx @kaiva/cli login), then run npx @kaiva/cli bridge push <name> --openapi <spec-url> --read-only (or --graphql <endpoint>).",
+    "New tools start switched off; --read-only switches on the ones that read.",
     "In a cloud agent sandbox such as Codex cloud or Claude Code on the web, allow the domains api.kaiv.ai and registry.npmjs.org before running these commands."
   ]
 }
